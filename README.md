@@ -1,7 +1,5 @@
 # Apexa Gizlilik Politikası
 
-**Son güncelleme: 12 Aralık 2026.**
-
 ## 1. Amaç ve kapsam
 
 Apexa, mali müşavirlik ofislerinin mükellef kayıtlarını ve muhasebe belgelerini yönetmesine, belge görüntülerinden yapay zekâ desteğiyle bilgi çıkarmasına ve muhasebe kayıt taslakları hazırlamasına yardımcı olan bir yazılım hizmetidir. Bu politika Apexa'nın web ve Android uygulamalarındaki kişisel veri işlemlerini, kullanıcının hesap ve ofis yönetimi ile belge işleme faaliyetlerini açıklar. Tarayıcı üzerinden sunulan muhasebe entegrasyonları, yalnız kullanıma açıldıkları ölçüde ilgili bölüm kapsamında değerlendirilir. Mevcut özel ofis pilotu, genel kullanıma açılmış bir üretim hizmeti değildir.
