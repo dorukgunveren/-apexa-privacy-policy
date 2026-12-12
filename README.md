@@ -57,7 +57,9 @@ Yapay zekâ sonuçları yapılandırılmış çıkarım ve muhasebe taslağı ol
 
 ## 9. Muhasebe entegrasyonları
 
-Apexa'nın web ortamında ayrı bir tarayıcı bağlayıcısı üzerinden muhasebe yazılımlarına ilişkin kontrollü veri okuma ve aktarım özellikleri geliştirilmektedir. Bu özellikler kullanıma açıldığında, kullanıcının başlattığı işlemler kapsamında ilgili mükellef kartı, firma, dönem, hesap planı veya muhasebe bağlamı gibi bilgiler alınabilir. Tarayıcı bağlayıcısının canlı kullanımı ve kayıt gönderme kapsamı dağıtım ortamına bağlıdır. Mevcut Android uygulamasında LUCA tarayıcı bağlayıcısı sunulmaz. Harici muhasebe hizmetleri kendi veri işleme koşullarına tabidir.
+LUCA muhasebe yazılımı için Apexa Connector (BETA) adlı Google Chrome tarayıcı eklentisi, yalnız özel ofis pilotu kapsamında ve yalnız davet edilen pilot kullanıcılara, Chrome Web Store üzerinden özel dağıtımla sunulan bir beta eklentidir; genel kullanıma açık değildir. Eklenti yalnız Apexa pilot web ortamıyla (https://hg.apexa.net.tr) çalışır ve salt okunurdur: kullanıcının başlattığı ve eklentinin kendi izin penceresinde onayladığı işlemler kapsamında LUCA'daki mükellef listesi ve kartları, firma, dönem, hesap planı veya gelir-gider seçenekleri gibi bilgileri okuyarak Apexa'ya aktarır. LUCA'da kayıt oluşturmaz, değiştirmez veya silmez; mevcut pilotta harici muhasebe sistemine kayıt gönderme özelliği etkin değildir.
+
+Eklentinin okuduğu bilgiler, hesap kanıtı, onay, tarayıcıda saklanan kayıtlar, aktarılan verilerin saklanması ve Chrome Web Store Sınırlı Kullanım koşulları [Apexa Connector Gizlilik Politikası](https://github.com/dorukgunveren/-apexa-privacy-policy/blob/main/apexa-connector-privacy.md)'nda ayrıca açıklanır. Mevcut Android uygulamasında LUCA tarayıcı bağlayıcısı sunulmaz. Harici muhasebe hizmetleri kendi veri işleme koşullarına tabidir.
 
 ## 10. Veri alıcıları ve yurt dışına aktarım
 
